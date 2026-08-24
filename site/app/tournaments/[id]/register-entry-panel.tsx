@@ -17,9 +17,9 @@ export type EntrySummary = {
 };
 
 /** Moves played against the package's own moves to prove it actually runs. */
-const SMOKE_MOVES = 20;
+const SMOKE_MOVES = 10;
 const SMOKE_COMPLETE = "smoke test complete";
-const SMOKE_MOVE_TIME_LIMIT_MS = 30_000;
+const SMOKE_MOVE_TIME_LIMIT_MS = 1000;
 
 type Phase = "idle" | "loading" | "smoke" | "saving";
 
